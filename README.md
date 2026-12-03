@@ -12,7 +12,6 @@
 I'm a software engineer with **7+ years of experience** building web applications, backend services and scalable software solutions. My main focus is **Java backend development**: RESTful APIs, microservices and cloud-based systems with **Spring Boot** and **AWS**.
 
 - 🏛️ **Currently:** Software Development Specialist at **Governo de Goiás**, working on state government systems, including financial applications and citizen-facing digital services.
-- 🌎 **International experience:** Full Stack Developer at **Ultrahaus Advisory & Product Studio** (Canada), building web and mobile products for finance and data processing startups.
 - 🎓 **Education:** Postgraduate specialization in **Generative Artificial Intelligence** (UFG) · Technologist degree in IT Management (Senac).
 - 🗣️ **Languages:** Portuguese (native) · English (full professional proficiency).
 
